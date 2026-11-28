@@ -1,0 +1,72 @@
+.verification-header { justify-content: space-between; }
+.verification-header a, .verification-guide a { color: var(--course-accent); text-underline-offset: 4px; }
+.verification-guide a, .verification-header a:hover { text-decoration: underline; }
+.verification-main { padding-block: clamp(32px, 5vw, 64px) 52px; }
+.verification-intro { margin-bottom: 16px; }
+.verification-intro h1 { font-size: clamp(2.65rem, 8vw, 5.5rem); max-width: 22ch; }
+.verification-assignment { max-width: 75ch; color: var(--course-muted); line-height: 1.6; }
+
+.verification-guide {
+  margin-block: 24px 32px;
+  border-left: 3px solid var(--course-accent);
+  background: #26161d;
+  border-radius: 0 10px 10px 0;
+  padding: 16px clamp(14px, 3vw, 22px);
+}
+.verification-guide p { max-width: 85ch; margin-top: 8px; color: var(--course-muted); line-height: 1.55; }
+.verification-guide ul { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-block: 12px; }
+.verification-guide h2, .verification-form-heading h2 { font-size: 1.125rem; font-weight: 700; }
+
+.verification-form-heading, .verification-actions {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 6px 12px;
+  margin-bottom: 12px;
+}
+.verification-panel {
+  margin-bottom: 12px;
+  padding: clamp(14px, 3vw, 26px);
+  border: 1px solid var(--course-border);
+  border-radius: 12px;
+  background: #171214;
+}
+.verification-panel h3 { font: 400 clamp(1.4rem, 3vw, 2rem)/1.15 Georgia, serif; margin-bottom: 16px; }
+.verification-criterion { min-inline-size: 0; margin-bottom: 18px; }
+.verification-criterion:last-child { margin-bottom: 0; }
+.verification-criterion legend { font-weight: 700; }
+.verification-panel p, .verification-form-heading p { color: var(--course-muted); font-size: .875rem; line-height: 1.5; }
+.verification-panel > p, .verification-criterion > p { margin: 4px 0 9px; }
+.verification-fields { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 10px; }
+.verification-panel label { display: block; margin-bottom: 4px; font-size: .875rem; font-weight: 650; }
+.verification-panel textarea {
+  display: block;
+  width: 100%;
+  padding: 9px 10px;
+  border: 1px solid #5c4149;
+  border-radius: 7px;
+  background: var(--course-bg);
+  color: var(--course-text);
+  resize: vertical;
+}
+
+.verification-actions { align-items: center; margin: 16px 0 0; gap: 12px; }
+.verification-actions button {
+  border-radius: 8px;
+  background: var(--course-accent);
+  padding: 9px 14px;
+  color: #200b11;
+  font-weight: 700;
+  cursor: pointer;
+}
+.verification-actions button:disabled { opacity: .58; cursor: default; }
+.verification-header a:focus-visible, .verification-guide a:focus-visible,
+.verification-panel :is(button, textarea):focus-visible {
+  outline: 2px solid var(--course-accent);
+  outline-offset: 3px;
+}
+
+@media (max-width: 550px) {
+  .verification-fields { grid-template-columns: minmax(0, 1fr); }
+}

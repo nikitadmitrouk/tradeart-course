@@ -1,0 +1,61 @@
+.market-header { justify-content: space-between; }
+.market-header a, .market-video { color: var(--course-accent); text-underline-offset: 4px; }
+.market-header a:hover, .market-video { text-decoration: underline; }
+
+.market-main { padding-block: clamp(32px, 5vw, 64px) 52px; }
+.market-intro { margin-bottom: 15px; }
+.market-intro h1 { font-size: clamp(2.55rem, 7vw, 5rem); max-width: 22ch; }
+.market-video { display: inline-block; margin-bottom: 30px; font-weight: 650; }
+
+.market-homework-heading, .market-actions {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+}
+.market-homework-heading { margin-bottom: 12px; }
+.market-homework-heading h2 { font-size: 1.125rem; font-weight: 700; }
+.market-homework-heading p, .market-actions p, .market-field p {
+  color: var(--course-muted);
+  font-size: .875rem;
+  line-height: 1.5;
+}
+.market-panel {
+  margin-bottom: 12px;
+  padding: clamp(15px, 3vw, 27px);
+  border: 1px solid var(--course-border);
+  border-radius: 12px;
+  background: #171214;
+}
+.market-panel h3 { font: 400 clamp(1.4rem, 3vw, 2rem)/1.15 Georgia, serif; }
+.market-task-intro { color: var(--course-muted); margin-top: 8px; max-width: 80ch; line-height: 1.55; }
+.market-field { margin-top: 18px; }
+.market-field label { font-weight: 700; display: block; }
+.market-field p { margin: 4px 0 8px; max-width: 90ch; }
+.market-field textarea {
+  display: block;
+  width: 100%;
+  padding: 9px 10px;
+  border: 1px solid #5c4149;
+  border-radius: 7px;
+  background: var(--course-bg);
+  color: var(--course-text);
+  resize: vertical;
+}
+
+.market-actions { align-items: center; margin-top: 16px; }
+.market-actions button {
+  border-radius: 8px;
+  background: var(--course-accent);
+  padding: 9px 14px;
+  color: #200b11;
+  font-weight: 700;
+  cursor: pointer;
+}
+.market-actions button:disabled { opacity: .58; cursor: default; }
+.market-header a:focus-visible, .market-video:focus-visible,
+.market-panel textarea:focus-visible, .market-actions button:focus-visible {
+  outline: 2px solid var(--course-accent);
+  outline-offset: 3px;
+}

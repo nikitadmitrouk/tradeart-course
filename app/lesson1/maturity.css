@@ -1,0 +1,82 @@
+.maturity-header { justify-content: space-between; }
+.maturity-header a { color: var(--course-accent); text-underline-offset: 4px; }
+.maturity-header a:hover { text-decoration: underline; }
+.maturity-header a:focus-visible,
+.maturity-actions button:focus-visible,
+.maturity-input input:focus-visible { outline: 2px solid var(--course-accent); outline-offset: 3px; }
+
+.maturity-main { padding-block: clamp(32px, 5vw, 64px) 52px; }
+.maturity-intro { margin-bottom: 28px; }
+.maturity-intro h1 { font-size: clamp(2.55rem, 7vw, 5rem); max-width: 22ch; }
+
+.maturity-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 18px;
+  color: var(--course-muted);
+}
+
+.maturity-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+.maturity-actions button {
+  border: 1px solid var(--course-border);
+  border-radius: 8px;
+  background: #211719;
+  padding: 9px 12px;
+  color: var(--course-text);
+  cursor: pointer;
+}
+.maturity-actions button:hover { border-color: var(--course-accent); }
+
+.maturity-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.maturity-card {
+  border: 1px solid var(--course-border);
+  border-radius: 14px;
+  background: #171214;
+  padding: clamp(16px, 3vw, 26px);
+}
+.maturity-card h2 { margin-bottom: 18px; font: 400 clamp(1.35rem, 3vw, 1.9rem)/1.15 Georgia, serif; }
+.maturity-field {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 4px 10px;
+  margin-bottom: 14px;
+}
+.maturity-field label { font-weight: 600; }
+.maturity-input { display: flex; align-items: center; gap: 7px; }
+.maturity-input input {
+  width: min(15ch, 26vw);
+  border: 1px solid #61444e;
+  border-radius: 7px;
+  background: #100c0e;
+  padding: 7px;
+  color: var(--course-text);
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.maturity-input input:disabled { opacity: .5; }
+.maturity-input input[aria-invalid] { border-color: var(--course-accent); }
+.maturity-input span { width: 3ch; font-size: .875rem; }
+.maturity-field small { grid-column: 1 / -1; }
+.maturity-field small, .maturity-result-note { color: var(--course-muted); font-size: .875rem; line-height: 1.45; }
+.maturity-field .maturity-error { color: var(--course-accent); }
+.maturity-results { border-top: 1px solid var(--course-border); }
+.maturity-results > div {
+  padding-block: 9px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 3px 10px;
+}
+.maturity-results dd { color: var(--course-accent); font-weight: 700; overflow-wrap: anywhere; }
+.maturity-results .maturity-result-note {
+  grid-column: 1 / -1;
+  color: var(--course-muted);
+  font-weight: 400;
+}
+
+@media (max-width: 850px) {
+  .maturity-grid { grid-template-columns: minmax(0, 1fr); }
+}
